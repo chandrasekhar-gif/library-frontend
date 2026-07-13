@@ -1,0 +1,88 @@
+.export-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.export-container h1 {
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.export-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.export-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.export-card:hover {
+  transform: translateY(-5px);
+}
+
+.export-icon {
+  font-size: 4rem;
+  margin-bottom: 15px;
+}
+
+.export-card h3 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.export-card p {
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.export-card button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.export-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.export-info {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.export-info h3 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.export-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.export-info li {
+  padding: 10px 0;
+  color: #666;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.export-info li:last-child {
+  border-bottom: none;
+}
+
+.export-info li strong {
+  color: #333;
+}
