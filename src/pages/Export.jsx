@@ -10,7 +10,7 @@ function Export() {
     try {
       setExporting(true);
       
-      const response = await fetch("http://localhost:8000/export");
+      const response = await fetch("https://libaray-backend.onrender.com/export");
       const data = await response.json();
       
       if (exportFormat === "json") {
@@ -62,7 +62,7 @@ function Export() {
 
   const handlePrint = async () => {
     try {
-      const response = await fetch("http://localhost:8000/all/books");
+      const response = await fetch("https://libaray-backend.onrender.com/all/books");
       const books = await response.json();
       
       const printWindow = window.open("", "_blank");

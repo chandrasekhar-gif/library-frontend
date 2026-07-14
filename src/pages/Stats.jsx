@@ -14,7 +14,7 @@ function Stats() {
   const fetchStats = async () => {
     try {
       setLoading(true);
-      const response = await fetch("http://localhost:8000/stats");
+      const response = await fetch("https://libaray-backend.onrender.com/stats");
       const data = await response.json();
       setStats(data);
       setLoading(false);

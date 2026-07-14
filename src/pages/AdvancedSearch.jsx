@@ -38,7 +38,7 @@ function AdvancedSearch() {
       if (searchParams.category) params.append("category", searchParams.category);
       if (searchParams.overdue) params.append("overdue", "true");
       
-      const response = await fetch(`http://localhost:8000/advanced-search?${params.toString()}`);
+      const response = await fetch(`https://libaray-backend.onrender.com/advanced-search?${params.toString()}`);
       const data = await response.json();
       
       setResults(data);
@@ -72,7 +72,7 @@ function AdvancedSearch() {
 
   const toggleReturn = async (book) => {
     try {
-      await fetch("http://localhost:8000/update/return", {
+      await fetch("https://libaray-backend.onrender.com/update/return", {
         method: "PATCH",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ 

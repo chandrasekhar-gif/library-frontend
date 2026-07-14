@@ -15,7 +15,7 @@ function Books() {
   const loadBooks = async () => {
     try {
       setLoading(true);
-      const response = await fetch("http://localhost:8000/all/books");
+      const response = await fetch("https://libaray-backend.onrender.com/all/books");
       const data = await response.json();
       setBooks(data);
       setLoading(false);
@@ -32,7 +32,7 @@ function Books() {
     }
     try {
       setLoading(true);
-      const response = await fetch(`http://localhost:8000/search?q=${search}`);
+      const response = await fetch(`https://libaray-backend.onrender.com/search?q=${search}`);
       const data = await response.json();
       setBooks(data);
       setLoading(false);
@@ -44,7 +44,7 @@ function Books() {
 
   const toggleReturn = async (book) => {
     try {
-      await fetch("http://localhost:8000/update/return", {
+      await fetch("https://libaray-backend.onrender.com/update/return", {
         method: "PATCH",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ 
@@ -63,7 +63,7 @@ function Books() {
     if (!window.confirm("Are you sure you want to delete this book?")) return;
     
     try {
-      await fetch(`http://localhost:8000/delete/${id}`, {
+      await fetch(`https://libaray-backend.onrender.com/delete/${id}`, {
         method: "DELETE"
       });
       toast.success("Book deleted successfully");

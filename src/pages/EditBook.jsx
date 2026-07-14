@@ -21,7 +21,7 @@ function EditBook() {
 
   const fetchBook = async () => {
     try {
-      const response = await fetch(`http://localhost:8000/book/${id}`);
+      const response = await fetch(`https://libaray-backend.onrender.com/book/${id}`);
       const book = await response.json();
       
       setFormData({
@@ -54,7 +54,7 @@ function EditBook() {
     }
 
     try {
-      const response = await fetch("http://localhost:8000/update/book", {
+      const response = await fetch("https://libaray-backend.onrender.com/update/book", {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

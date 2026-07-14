@@ -7,7 +7,7 @@ function Home() {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    fetch("http://localhost:8000/stats")
+    fetch("https://libaray-backend.onrender.com/stats")
       .then(res => res.json())
       .then(data => {
         setStats(data);
